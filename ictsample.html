@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toyland - Toys</title>
+    <link rel="stylesheet" href="./sample.css">
+  </head>
+  <body>
+    <div class="promo-bar">Free Shipping on Orders Above ₹999</div>
+
+    <header class="site-header">
+      <div class="header-main">
+        <a class="brand" href="#home" aria-label="Toyland home">
+          <img src="./ToyLand_%20Play,%20Shop,%20Smile.png" alt="ToyLand - Play, Shop, Smile">
+        </a>
+        <form class="search" role="search">
+          <input type="search" name="query" placeholder="Search for toys, games, puzzles..." aria-label="Search toys">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="account-links" aria-label="Account">
+          <button type="button" class="account-button" id="accountButton">Login</button>
+          <button type="button" class="account-button" id="logoutButton" hidden>Logout</button>
+          <button type="button" class="account-button" data-open="wishlistModal">Wishlist <span class="count-badge" id="wishlistCount">0</span></button>
+          <button type="button" class="account-button" data-open="cartModal">Cart <span class="count-badge" id="cartCount">0</span></button>
+        </nav>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" data-store-page>Home</a>
+        <a href="#shop">Shop All</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#categories">Categories</a>
+        <a href="#best-sellers">Best Sellers</a>
+        <a href="#about" data-info-page="about">About Us</a>
+        <a href="#privacy" data-info-page="privacy">Privacy Policy</a>
+        <a href="#terms" data-info-page="terms">Terms and Conditions</a>
+        <a href="#contact" data-info-page="contact">Contact Us</a>
+        <a href="#faq" data-info-page="faq">FAQ's</a>
+      </nav>
+    </header>
+
+    <section id="informationPage" class="information-page" hidden>
+      <div class="information-page-toolbar">
+        <button type="button" id="backToStore" class="back-to-store">← Back to Store</button>
+        <span id="informationPageTitle"></span>
+      </div>
+      <div id="informationPageContent"></div>
+    </section>
+
+    <main>
+      <section id="home" class="hero page-section">
+        <div class="hero-copy">
+          <h1>Welcome to the TOYLAND</h1>
+          <p>TOYLAND is an online toy shopping e-commerce website where customers can explore and purchase a wide range of toys for children of different age groups. It provides categories such as educational toys, soft toys, building blocks, dolls, and games.</p>
+          <a class="primary-button" href="#shop">Visit Toyland</a>
+        </div>
+        <img src="./assets/teddy.jpg" alt="Soft teddy bear">
+      </section>
+
+      <section id="categories" class="category-section">
+        <h2>Explore by Category</h2>
+        <div class="category-grid">
+          <article class="category-card" data-category="soft" role="button" tabindex="0" aria-label="Show Soft Toys">
+            <img src="./assets/teddy.jpg" alt="Soft teddy bear">
+            <span class="tag pink">Soft Toys</span>
+            <h3>Soft Toys</h3>
+            <p>Cute and cuddly friends.</p>
+          </article>
+          <article class="category-card" data-category="educational" role="button" tabindex="0" aria-label="Show Educational Toys">
+            <img src="./dino.png" alt="Dinosaur educational toy">
+            <span class="tag blue">Educational Toys</span>
+            <h3>Educational Toys</h3>
+            <p>Learn while having fun.</p>
+          </article>
+          <article class="category-card" data-category="remote" role="button" tabindex="0" aria-label="Show Remote Control Toys">
+            <img src="./assets/car.jpg" alt="Remote control car">
+            <span class="tag blue">Remote Control Toys</span>
+            <h3>Remote Control Toys</h3>
+            <p>Exciting playtime adventures.</p>
+          </article>
+          <article class="category-card" data-category="books" role="button" tabindex="0" aria-label="Show Books and Games">
+            <img src="./book.png" alt="Learning activity book">
+            <span class="tag green">Books &amp; Games</span>
+            <h3>Books &amp; Games</h3>
+            <p>Read, learn and play.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="shop" class="shop-section page-section">
+        <h2>Shop All Toys</h2>
+        <p>Find your favourite toys at Toyland!</p>
+        <a class="primary-button" href="#categories">Shop Now</a>
+        <div class="shop-filters" aria-label="Filter toys by category">
+          <button type="button" class="shop-filter active" data-filter="all">All Toys</button>
+          <button type="button" class="shop-filter" data-filter="soft">Soft Toys</button>
+          <button type="button" class="shop-filter" data-filter="educational">Educational Toys</button>
+          <button type="button" class="shop-filter" data-filter="remote">Remote Control Toys</button>
+          <button type="button" class="shop-filter" data-filter="books">Books &amp; Games</button>
+        </div>
+        <p class="filter-status" aria-live="polite"></p>
+        <div class="product-grid">
+          <article class="product-card" data-category="soft">
+            <img src="./assets/teddy.jpg" alt="Cute teddy bear">
+            <h3>Cute Teddy Bear</h3>
+            <p class="price">₹499</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Cute Teddy Bear" data-price="499">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Cute Teddy Bear" aria-label="Add Cute Teddy Bear to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="educational">
+            <img src="./dino.png" alt="Roaring dinosaur toy">
+            <h3>Roaring Dino Friend</h3>
+            <p class="price">₹499</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Roaring Dino Friend" data-price="499">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Roaring Dino Friend" aria-label="Add Roaring Dino Friend to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="remote">
+            <img src="./assets/car.jpg" alt="Remote control car">
+            <h3>Remote Control Car</h3>
+            <p class="price">₹699</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Remote Control Car" data-price="699">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Remote Control Car" aria-label="Add Remote Control Car to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="soft">
+            <img src="./monkey.png" alt="Soft monkey plush toy">
+            <h3>Mischievous Monkey</h3>
+            <p class="price">₹449</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Mischievous Monkey" data-price="449">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Mischievous Monkey" aria-label="Add Mischievous Monkey to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="educational">
+            <img src="./dino.png" alt="Dino discovery play set">
+            <h3>Dino Discovery Set</h3>
+            <p class="price">₹549</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Dino Discovery Set" data-price="549">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Dino Discovery Set" aria-label="Add Dino Discovery Set to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="books">
+            <img src="./book.png" alt="Adventure story and activity book">
+            <h3>Toyland Adventure Book</h3>
+            <p class="price">₹599</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Toyland Adventure Book" data-price="599">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Toyland Adventure Book" aria-label="Add Toyland Adventure Book to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="educational">
+            <img src="./sonic.png" alt="Talking Sonic action figure">
+            <h3>Ultimate Talking Sonic</h3>
+            <p class="price">₹899</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Ultimate Talking Sonic" data-price="899">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Ultimate Talking Sonic" aria-label="Add Ultimate Talking Sonic to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="books">
+            <img src="./puzzle%20.png" alt="35 piece Doraemon puzzle">
+            <h3>35-Piece Doraemon Puzzle</h3>
+            <p class="price">₹349</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="35-Piece Doraemon Puzzle" data-price="349">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="35-Piece Doraemon Puzzle" aria-label="Add 35-Piece Doraemon Puzzle to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="soft">
+            <img src="./assets/teddy.jpg" alt="Cuddly bunny plush toy">
+            <h3>Cuddly Bunny Plush</h3>
+            <p class="price">₹399</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Cuddly Bunny Plush" data-price="399">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Cuddly Bunny Plush" aria-label="Add Cuddly Bunny Plush to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="soft">
+            <img src="./monkey.png" alt="Fluffy elephant plush toy">
+            <h3>Fluffy Elephant Plush</h3>
+            <p class="price">₹479</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Fluffy Elephant Plush" data-price="479">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Fluffy Elephant Plush" aria-label="Add Fluffy Elephant Plush to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="educational">
+            <img src="./dino.png" alt="Learning dinosaur toy">
+            <h3>Learning Dino</h3>
+            <p class="price">₹579</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Learning Dino" data-price="579">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Learning Dino" aria-label="Add Learning Dino to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="educational">
+            <img src="./sonic.png" alt="Sonic learning action figure">
+            <h3>Sonic Learning Robot</h3>
+            <p class="price">₹749</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Sonic Learning Robot" data-price="749">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Sonic Learning Robot" aria-label="Add Sonic Learning Robot to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="remote">
+            <img src="./assets/car.jpg" alt="Remote control racing jeep">
+            <h3>Remote Racing Jeep</h3>
+            <p class="price">₹799</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Remote Racing Jeep" data-price="799">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Remote Racing Jeep" aria-label="Add Remote Racing Jeep to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="remote">
+            <img src="./assets/car.jpg" alt="Remote control stunt car">
+            <h3>Remote Stunt Car</h3>
+            <p class="price">₹849</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Remote Stunt Car" data-price="849">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Remote Stunt Car" aria-label="Add Remote Stunt Car to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="books">
+            <img src="./puzzle%20.png" alt="Space themed puzzle">
+            <h3>Space Adventure Puzzle</h3>
+            <p class="price">₹379</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Space Adventure Puzzle" data-price="379">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Space Adventure Puzzle" aria-label="Add Space Adventure Puzzle to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="books">
+            <img src="./book.png" alt="Kids activity book">
+            <h3>Kids Activity Book</h3>
+            <p class="price">₹329</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Kids Activity Book" data-price="329">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Kids Activity Book" aria-label="Add Kids Activity Book to wishlist">♡</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="new-arrivals" class="shop-section page-section">
+        <h2>New Toy Arrivals</h2>
+        <p>Fresh favorites just added to Toyland!</p>
+        <div class="product-grid three">
+          <article class="product-card">
+            <img src="./dino.png" alt="Friendly dinosaur toy">
+            <h3>Dino Explorer</h3>
+            <p class="price">₹649</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Dino Explorer" data-price="649">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Dino Explorer" aria-label="Add Dino Explorer to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="./monkey.png" alt="Happy monkey plush toy">
+            <h3>Happy Monkey Plush</h3>
+            <p class="price">₹529</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Happy Monkey Plush" data-price="529">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Happy Monkey Plush" aria-label="Add Happy Monkey Plush to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="./book.png" alt="Colorful picture and activity book">
+            <h3>My Toyland Activity Book</h3>
+            <p class="price">₹299</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="My Toyland Activity Book" data-price="299">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="My Toyland Activity Book" aria-label="Add My Toyland Activity Book to wishlist">♡</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="best-sellers" class="bestsellers page-section">
+        <h2>Our Best Sellers</h2>
+        <p>Most loved toys by our little customers!</p>
+        <a class="primary-button" href="#shop">Shop Now</a>
+        <div class="product-grid three">
+          <article class="product-card">
+            <img src="./assets/teddy.jpg" alt="Cute teddy bear">
+            <h3>Cute Teddy Bear</h3>
+            <p class="price">₹499</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Cute Teddy Bear" data-price="499">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Cute Teddy Bear" aria-label="Add Cute Teddy Bear to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="./dino.png" alt="Roaring dinosaur toy">
+            <h3>Roaring Dino Friend</h3>
+            <p class="price">₹499</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Roaring Dino Friend" data-price="499">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Roaring Dino Friend" aria-label="Add Roaring Dino Friend to wishlist">♡</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="./assets/car.jpg" alt="Remote control car">
+            <h3>Remote Control Car</h3>
+            <p class="price">₹699</p>
+            <div class="product-actions">
+              <button type="button" class="add-cart" data-name="Remote Control Car" data-price="699">Add to Cart</button>
+              <button type="button" class="wishlist-button" data-name="Remote Control Car" aria-label="Add Remote Control Car to wishlist">♡</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <div class="hero page-section">
+          <div class="hero-copy">
+            <h2>About Us</h2>
+            <p>Welcome to Toyland, your one-stop destination for fun, learning, and happiness!</p>
+            <a class="primary-button" href="#shop">Shop Now</a>
+          </div>
+          <img src="./assets/teddy.jpg" alt="Teddy bear">
+        </div>
+        <article class="story-card">
+          <h2>Our Story</h2>
+          <p>We offer a wide range of toys for children of all ages, including educational toys, soft toys, dolls, puzzles, building blocks, and games. Our goal is to make every child's playtime exciting, creative, and enjoyable.</p>
+          <p>We believe that toys are not just for playing but also help children learn, explore, and develop new skills. At Toyland, we make toy shopping easy, safe, and enjoyable for every family.</p>
+        </article>
+      </section>
+
+      <section id="privacy" class="story-card policy-section">
+        <h2>Privacy Policy</h2>
+        <p>At Toyland, we respect your privacy and value your trust. We collect basic information such as your name, email, phone number, and delivery address to process your orders.</p>
+        <p>Your information is used only to improve your shopping experience and provide better services. We do not sell your personal information to others. We take necessary steps to keep your data safe and secure. By using our website, you agree to our Privacy Policy.</p>
+      </section>
+
+      <section id="terms" class="story-card policy-section">
+        <h2>Terms and Conditions</h2>
+        <p>By using Toyland, you agree to follow our terms and conditions. Customers must provide correct information while placing an order. All products are subject to availability. Prices and product details may change without prior notice.</p>
+        <p>Customers are responsible for keeping their account information secure. Toyland reserves the right to update its policies and services whenever necessary.</p>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div class="hero page-section contact-hero">
+          <div class="hero-copy">
+            <h2>Contact Us</h2>
+            <p>We are always happy to help you! If you have any questions, suggestions, or issues regarding our products or orders, feel free to contact us. Our customer support team is here to assist you and make your shopping experience easy and enjoyable.</p>
+            <a class="primary-button" href="#shop">Shop Now</a>
+          </div>
+        </div>
+        <h2 class="contact-title">Contact Information</h2>
+        <div class="contact-grid">
+          <article><h3>Email</h3><p>support@toyland.com</p></article>
+          <article><h3>Phone</h3><p>+91 7032544571</p></article>
+          <article><h3>Address</h3><p>Adoni, AP, India</p></article>
+        </div>
+        <form class="contact-form">
+          <h2>Send Us a Message</h2>
+          <label>Your Name<input type="text" name="name"></label>
+          <label>Email Address<input type="email" name="email"></label>
+          <label>Your Message<textarea name="message" rows="5"></textarea></label>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+
+      <section id="faq" class="story-card faq-section">
+        <h2>FAQ's</h2>
+        <ol>
+          <li><strong>What is Toyland?</strong><p>Toyland is an online toy store where you can find different types of toys for children of all ages.</p></li>
+          <li><strong>How can I place an order?</strong><p>Browse our products, select your favourite toy, add it to your cart, and proceed to checkout.</p></li>
+          <li><strong>Do you offer delivery?</strong><p>Yes, we provide home delivery to customers at their registered delivery address.</p></li>
+          <li><strong>What types of toys are available?</strong><p>We offer educational toys, soft toys, dolls, puzzles, building blocks, and games.</p></li>
+          <li><strong>Can I cancel my order?</strong><p>Yes, you can request order cancellation before the product is shipped.</p></li>
+          <li><strong>Do you accept online payments?</strong><p>Yes, you can make payments using the available online payment options.</p></li>
+          <li><strong>How can I track my order?</strong><p>You can check your order status through the order tracking section on our website.</p></li>
+          <li><strong>Can I return or exchange a product?</strong><p>Yes, eligible products can be returned or exchanged according to our return policy.</p></li>
+          <li><strong>How can I contact customer support?</strong><p>You can contact our support team through email or the Contact Us page.</p></li>
+          <li><strong>Do I need an account to shop?</strong><p>Creating an account helps you manage orders, save details, and enjoy a better shopping experience.</p></li>
+        </ol>
+      </section>
+    </main>
+
+    <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel">
+        <button type="button" class="modal-close" data-close aria-label="Close login">&times;</button>
+        <h2 id="loginTitle">Login to Toyland</h2>
+        <div class="account-tabs" role="tablist" aria-label="Account options">
+          <button type="button" class="account-tab active" data-account-mode="login">Login</button>
+          <button type="button" class="account-tab" data-account-mode="signup">Create Account</button>
+        </div>
+        <form id="loginForm" data-mode="login">
+          <label id="signupNameField" hidden>Full Name<input type="text" name="name" minlength="2"></label>
+          <label>Email Address<input type="email" name="email" required></label>
+          <label>Password<input type="password" name="password" minlength="4" required></label>
+          <label id="signupConfirmField" hidden>Confirm Password<input type="password" name="confirmPassword" minlength="4"></label>
+          <button type="submit" class="primary-button" id="accountSubmitButton">Login</button>
+        </form>
+        <p class="field-error" id="accountFieldError" aria-live="polite"></p>
+        <p class="modal-message" id="loginMessage"></p>
+      </div>
+    </div>
+
+    <div class="modal" id="wishlistModal" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel">
+        <button type="button" class="modal-close" data-close aria-label="Close wishlist">&times;</button>
+        <h2 id="wishlistTitle">Your Wishlist</h2>
+        <div id="wishlistItems" class="modal-list"></div>
+      </div>
+    </div>
+
+    <div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel">
+        <button type="button" class="modal-close" data-close aria-label="Close cart">&times;</button>
+        <h2 id="cartTitle">Your Cart</h2>
+        <div id="cartItems" class="modal-list"></div>
+        <div class="cart-total">Total: <strong id="cartTotal">₹0</strong></div>
+        <button type="button" class="primary-button" id="checkoutButton">Checkout</button>
+      </div>
+    </div>
+
+    <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-panel">
+        <button type="button" class="modal-close" data-close aria-label="Close checkout">&times;</button>
+        <h2 id="checkoutTitle">Checkout</h2>
+        <form id="checkoutForm">
+          <label>Full Name<input type="text" name="customerName" required></label>
+          <label>Mobile Number<input type="tel" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required></label>
+          <label>Delivery Address<textarea name="address" rows="3" required></textarea></label>
+          <fieldset class="payment-options">
+            <legend>Payment Method</legend>
+            <label>
+              <input type="radio" name="payment" value="cod" checked>
+              Cash on Delivery
+            </label>
+            <label>
+              <input type="radio" name="payment" value="upi">
+              UPI
+            </label>
+          </fieldset>
+          <label id="upiField" hidden>UPI ID<input type="text" name="upiId" placeholder="name@bank"></label>
+          <div class="offers-section">
+            <h3>Available Offers</h3>
+            <p id="offerEligibility">Offers are available on purchases above ₹999.</p>
+            <div id="offerOptions" class="offer-options"></div>
+            <button type="button" id="removeOfferButton" class="remove-offer" hidden>Remove applied offer</button>
+          </div>
+          <div class="checkout-summary">
+            <div>Order total: <strong id="checkoutSubtotal">₹0</strong></div>
+            <div>Offer discount: <strong id="checkoutDiscount">₹0</strong></div>
+            <div class="checkout-total">Amount to Pay: <strong id="checkoutTotal">₹0</strong></div>
+          </div>
+          <button type="submit" class="primary-button">Place Order</button>
+        </form>
+        <div id="orderConfirmation" class="order-confirmation" hidden>
+          <div class="confirmation-icon" aria-hidden="true">✓</div>
+          <h3>Order Confirmed!</h3>
+          <p>Thank you! 😊 </p>
+          <p id="confirmationDetails"></p>
+          <button type="button" id="continueShoppingButton" class="primary-button">Continue Shopping</button>
+        </div>
+        <p class="modal-message" id="checkoutMessage"></p>
+      </div>
+    </div>
+
+    <script>
+      const wishlist = new Set(JSON.parse(localStorage.getItem("toylandWishlist") || "[]"));
+      let cart = JSON.parse(localStorage.getItem("toylandCart") || "[]");
+
+      function saveState() {
+        localStorage.setItem("toylandWishlist", JSON.stringify([...wishlist]));
+        localStorage.setItem("toylandCart", JSON.stringify(cart));
+      }
+
+      function openModal(id) {
+        const modal = document.getElementById(id);
+        if (!modal) return;
+        modal.hidden = false;
+        document.body.classList.add("modal-open");
+        modal.querySelector("button, input")?.focus();
+      }
+
+      function closeModal(modal) {
+        modal.hidden = true;
+        if (!document.querySelector(".modal:not([hidden])")) {
+          document.body.classList.remove("modal-open");
+        }
+      }
+
+      const accountButton = document.getElementById("accountButton");
+      const logoutButton = document.getElementById("logoutButton");
+
+      function setAccount(displayName) {
+        if (displayName) {
+          localStorage.setItem("toylandAccount", displayName);
+          accountButton.textContent = `Hi, ${displayName}`;
+          accountButton.classList.add("logged-in");
+          accountButton.setAttribute("aria-label", `Logged in as ${displayName}`);
+          logoutButton.hidden = false;
+        } else {
+          localStorage.removeItem("toylandAccount");
+          accountButton.textContent = "Login";
+          accountButton.classList.remove("logged-in");
+          accountButton.setAttribute("aria-label", "Login to Toyland");
+          logoutButton.hidden = true;
+        }
+      }
+
+      accountButton.addEventListener("click", () => {
+        if (localStorage.getItem("toylandAccount")) {
+          return;
+        }
+        openModal("loginModal");
+      });
+
+      logoutButton.addEventListener("click", () => setAccount(""));
+      setAccount(localStorage.getItem("toylandAccount") || "");
+
+      function renderWishlist() {
+        document.getElementById("wishlistCount").textContent = wishlist.size;
+        const container = document.getElementById("wishlistItems");
+        container.replaceChildren();
+
+        if (wishlist.size) {
+          wishlist.forEach(name => {
+            const productButton = [...document.querySelectorAll(".wishlist-button")]
+              .find(button => button.dataset.name === name);
+            const product = productButton?.closest(".product-card");
+            const row = document.createElement("div");
+            row.className = "modal-row wishlist-row";
+
+            if (product) {
+              const image = product.querySelector("img").cloneNode();
+              const details = document.createElement("div");
+              details.className = "wishlist-details";
+              const title = document.createElement("h3");
+              const price = document.createElement("span");
+              title.textContent = product.querySelector("h3").textContent;
+              price.textContent = product.querySelector(".price").textContent;
+              details.append(title, price);
+              row.append(image, details);
+            } else {
+              const title = document.createElement("span");
+              title.textContent = name;
+              row.append(title);
+            }
+
+            const removeButton = document.createElement("button");
+            removeButton.type = "button";
+            removeButton.className = "remove-button";
+            removeButton.dataset.removeWishlist = name;
+            removeButton.textContent = "Remove";
+            row.append(removeButton);
+            container.append(row);
+          });
+        } else {
+          const emptyMessage = document.createElement("p");
+          emptyMessage.textContent = "Your wishlist is empty.";
+          container.append(emptyMessage);
+        }
+
+        document.querySelectorAll(".wishlist-button").forEach(button => {
+          const active = wishlist.has(button.dataset.name);
+          button.classList.toggle("active", active);
+          button.textContent = active ? "♥" : "♡";
+        });
+      }
+
+      function renderCart() {
+        const quantity = cart.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById("cartCount").textContent = quantity;
+        const container = document.getElementById("cartItems");
+        const total = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+        document.getElementById("cartTotal").textContent = `₹${total}`;
+        container.replaceChildren();
+
+        if (cart.length) {
+          cart.forEach(item => {
+            const productButton = [...document.querySelectorAll(".add-cart")]
+              .find(button => button.dataset.name === item.name);
+            const product = productButton?.closest(".product-card");
+            const row = document.createElement("div");
+            row.className = "modal-row cart-row";
+
+            if (product) {
+              const image = product.querySelector("img").cloneNode();
+              const details = document.createElement("div");
+              details.className = "cart-item-details";
+              const title = document.createElement("h3");
+              const price = document.createElement("span");
+              title.textContent = item.name;
+              price.textContent = `₹${item.price} each · ₹${item.price * item.quantity} total`;
+              details.append(title, price);
+              row.append(image, details);
+            } else {
+              const title = document.createElement("span");
+              title.textContent = item.name;
+              row.append(title);
+            }
+
+            const controls = document.createElement("div");
+            controls.className = "quantity-controls";
+            const decrementButton = document.createElement("button");
+            decrementButton.type = "button";
+            decrementButton.dataset.cartChange = item.name;
+            decrementButton.dataset.change = -1;
+            decrementButton.setAttribute("aria-label", `Remove one ${item.name}`);
+            decrementButton.textContent = "-";
+            controls.append(decrementButton);
+            const count = document.createElement("strong");
+            count.textContent = item.quantity;
+            controls.append(count);
+            const addButton = document.createElement("button");
+            addButton.type = "button";
+            addButton.dataset.cartChange = item.name;
+            addButton.dataset.change = 1;
+            addButton.setAttribute("aria-label", `Add one ${item.name}`);
+            addButton.textContent = "+";
+            controls.append(addButton);
+            row.append(controls);
+            container.append(row);
+          });
+        } else {
+          const emptyMessage = document.createElement("p");
+          emptyMessage.textContent = "Your cart is empty.";
+          container.append(emptyMessage);
+        }
+      }
+
+      document.querySelectorAll("[data-open]").forEach(button => {
+        button.addEventListener("click", () => openModal(button.dataset.open));
+      });
+
+      document.querySelectorAll("[data-close]").forEach(button => {
+        button.addEventListener("click", () => closeModal(button.closest(".modal")));
+      });
+
+      document.querySelectorAll(".wishlist-button").forEach(button => {
+        button.addEventListener("click", () => {
+          const name = button.dataset.name;
+          wishlist.has(name) ? wishlist.delete(name) : wishlist.add(name);
+          saveState();
+          renderWishlist();
+        });
+      });
+
+      document.querySelectorAll(".add-cart").forEach(button => {
+        button.addEventListener("click", () => {
+          const existing = cart.find(item => item.name === button.dataset.name);
+          if (existing) existing.quantity += 1;
+          else cart.push({ name: button.dataset.name, price: Number(button.dataset.price), quantity: 1 });
+          saveState();
+          renderCart();
+          button.textContent = "Added!";
+          setTimeout(() => { button.textContent = "Add to Cart"; }, 900);
+        });
+      });
+
+      document.addEventListener("click", event => {
+        const removeWishlist = event.target.closest("[data-remove-wishlist]");
+        if (removeWishlist) {
+          wishlist.delete(removeWishlist.dataset.removeWishlist);
+          saveState();
+          renderWishlist();
+        }
+
+        const cartChange = event.target.closest("[data-cart-change]");
+        if (cartChange) {
+          const item = cart.find(product => product.name === cartChange.dataset.cartChange);
+          if (item) {
+            item.quantity += Number(cartChange.dataset.change);
+            if (item.quantity <= 0) cart = cart.filter(product => product !== item);
+            saveState();
+            renderCart();
+          }
+        }
+      });
+
+      document.querySelectorAll("[data-account-mode]").forEach(tab => {
+        tab.addEventListener("click", () => {
+          const mode = tab.dataset.accountMode;
+          const form = document.getElementById("loginForm");
+          const signupName = document.querySelector('[name="name"]');
+          const signupConfirm = document.querySelector('[name="confirmPassword"]');
+          document.querySelectorAll("[data-account-mode]").forEach(button => button.classList.toggle("active", button === tab));
+          form.dataset.mode = mode;
+          document.getElementById("signupNameField").hidden = mode !== "signup";
+          document.getElementById("signupConfirmField").hidden = mode !== "signup";
+          signupName.required = mode === "signup";
+          signupConfirm.required = mode === "signup";
+          document.getElementById("loginTitle").textContent = mode === "signup" ? "Create Toyland Account" : "Login to Toyland";
+          document.getElementById("accountSubmitButton").textContent = mode === "signup" ? "Create Account" : "Login";
+          document.getElementById("loginMessage").textContent = "";
+          document.getElementById("accountFieldError").textContent = "";
+        });
+      });
+
+      document.getElementById("loginForm").addEventListener("submit", event => {
+        event.preventDefault();
+        const form = event.currentTarget;
+        const data = new FormData(form);
+        const mode = form.dataset.mode;
+        const email = String(data.get("email") || "").trim();
+        const password = String(data.get("password") || "");
+        const name = String(data.get("name") || "").trim();
+        const confirmPassword = String(data.get("confirmPassword") || "");
+        const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        const namePattern = /^[a-zA-Z][a-zA-Z .'-]{1,49}$/;
+        const passwordPattern = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d@$!%*?&]{8,}$/;
+        const message = document.getElementById("accountFieldError");
+
+        message.textContent = "";
+        document.getElementById("loginMessage").textContent = "";
+
+        if (!emailPattern.test(email)) {
+          message.textContent = "Enter a valid email address.";
+          form.elements.email.focus();
+          return;
+        }
+
+        if (mode === "login" && (password.length < 4 || /\s/.test(password))) {
+          message.textContent = "Password must be at least 4 characters with no spaces.";
+          form.elements.password.focus();
+          return;
+        }
+
+        if (mode === "signup") {
+          if (!namePattern.test(name)) {
+            message.textContent = "Name must be 2-50 letters and may include spaces, . ' or -.";
+            form.elements.name.focus();
+            return;
+          }
+          if (!passwordPattern.test(password)) {
+            message.textContent = "Password must be 8+ characters with letters and at least one number.";
+            form.elements.password.focus();
+            return;
+          }
+          if (password !== confirmPassword) {
+            message.textContent = "Passwords do not match.";
+            form.elements.confirmPassword.focus();
+            return;
+          }
+        }
+
+        const displayName = mode === "signup" ? name : email.split("@")[0];
+        setAccount(displayName);
+        document.getElementById("loginMessage").textContent = mode === "signup"
+          ? `Account created successfully for ${name}!`
+          : `Welcome back, ${displayName}!`;
+        form.reset();
+        closeModal(document.getElementById("loginModal"));
+      });
+
+      const checkoutOffers = [
+        { id: "percent10", name: "Toyland 10% Offer", description: "Get 10% off (up to ₹300)", discount: total => Math.min(Math.round(total * 0.10), 300) },
+        { id: "flat150", name: "Flat ₹150 Offer", description: "Save ₹150 on this order", discount: total => Math.min(150, total) },
+        { id: "percent15", name: "Toyland 15% Offer", description: "Get 15% off (up to ₹400)", discount: total => Math.min(Math.round(total * 0.15), 400) }
+      ];
+      let selectedOfferId = "";
+
+      function cartTotal() {
+        return cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+      }
+
+      function selectedOffer() {
+        return checkoutOffers.find(offer => offer.id === selectedOfferId);
+      }
+
+      function updateCheckoutAmount() {
+        const subtotal = cartTotal();
+        const eligible = subtotal > 999;
+        const offer = eligible ? selectedOffer() : null;
+        const discount = offer ? offer.discount(subtotal) : 0;
+
+        document.getElementById("checkoutSubtotal").textContent = `₹${subtotal}`;
+        document.getElementById("checkoutDiscount").textContent = `₹${discount}`;
+        document.getElementById("checkoutTotal").textContent = `₹${Math.max(0, subtotal - discount)}`;
+        document.getElementById("offerEligibility").textContent = eligible
+          ? "Your order qualifies for the offers below."
+          : `Add ₹${999 - subtotal + 1} more to qualify for offers (required: above ₹999).`;
+        document.getElementById("removeOfferButton").hidden = !selectedOfferId;
+      }
+
+      function renderCheckoutOffers() {
+        const container = document.getElementById("offerOptions");
+        container.replaceChildren();
+        const eligible = cartTotal() > 999;
+
+        checkoutOffers.forEach(offer => {
+          const label = document.createElement("label");
+          label.className = "offer-option";
+          if (!eligible) label.classList.add("disabled");
+
+          const radio = document.createElement("input");
+          radio.type = "radio";
+          radio.name = "checkoutOffer";
+          radio.value = offer.id;
+          radio.disabled = !eligible;
+          radio.checked = selectedOfferId === offer.id;
+
+          const details = document.createElement("span");
+          const title = document.createElement("strong");
+          title.textContent = offer.name;
+          const description = document.createElement("small");
+          description.textContent = eligible ? offer.description : "Available above ₹999";
+          details.append(title, description);
+          label.append(radio, details);
+          container.append(label);
+        });
+
+        container.querySelectorAll('[name="checkoutOffer"]').forEach(radio => {
+          radio.addEventListener("change", () => {
+            selectedOfferId = radio.checked ? radio.value : "";
+            updateCheckoutAmount();
+          });
+        });
+        updateCheckoutAmount();
+      }
+
+      document.getElementById("removeOfferButton").addEventListener("click", () => {
+        selectedOfferId = "";
+        renderCheckoutOffers();
+      });
+
+      document.getElementById("checkoutButton").addEventListener("click", () => {
+        if (!cart.length) return;
+        selectedOfferId = "";
+        renderCheckoutOffers();
+        document.getElementById("checkoutForm").hidden = false;
+        document.getElementById("orderConfirmation").hidden = true;
+        closeModal(document.getElementById("cartModal"));
+        openModal("checkoutModal");
+      });
+
+      document.querySelectorAll('[name="payment"]').forEach(input => {
+        input.addEventListener("change", () => {
+          const upiField = document.getElementById("upiField");
+          const upiInput = upiField.querySelector("input");
+          upiField.hidden = input.value !== "upi";
+          upiInput.required = input.value === "upi" && input.checked;
+        });
+      });
+
+      document.getElementById("checkoutForm").addEventListener("submit", event => {
+        event.preventDefault();
+        const data = new FormData(event.currentTarget);
+        const payment = data.get("payment") === "upi" ? "UPI" : "Cash on Delivery";
+        const orderNumber = `TL${Date.now().toString().slice(-6)}`;
+        const amountPaid = document.getElementById("checkoutTotal").textContent;
+        document.getElementById("checkoutForm").hidden = true;
+        document.getElementById("checkoutMessage").textContent = "";
+        document.getElementById("confirmationDetails").textContent =
+          `Order ${orderNumber} · ${payment} · Amount paid: ${amountPaid}`;
+        document.getElementById("orderConfirmation").hidden = false;
+        cart = [];
+        saveState();
+        renderCart();
+        selectedOfferId = "";
+      });
+
+      document.getElementById("continueShoppingButton").addEventListener("click", () => {
+        closeModal(document.getElementById("checkoutModal"));
+        document.getElementById("checkoutForm").reset();
+        document.getElementById("checkoutForm").hidden = false;
+        document.getElementById("orderConfirmation").hidden = true;
+        document.getElementById("upiField").hidden = true;
+      });
+
+      document.querySelector(".search").addEventListener("submit", event => {
+        event.preventDefault();
+        const query = event.currentTarget.elements.query.value.trim().toLowerCase();
+        if (!query) {
+          filterProducts("all", true);
+          return;
+        }
+
+        let visibleCount = 0;
+        shopProducts.forEach(product => {
+          const searchableText = `${product.textContent} ${product.dataset.category}`.toLowerCase();
+          const visible = searchableText.includes(query);
+          product.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+        filterButtons.forEach(button => {
+          button.classList.remove("active");
+          button.setAttribute("aria-pressed", "false");
+        });
+        categoryCards.forEach(card => card.classList.remove("active"));
+        filterStatus.textContent = visibleCount
+          ? `Found ${visibleCount} toy${visibleCount === 1 ? "" : "s"} for "${event.currentTarget.elements.query.value.trim()}".`
+          : `No toys found for "${event.currentTarget.elements.query.value.trim()}".`;
+        document.getElementById("shop").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      document.querySelector(".contact-form").addEventListener("submit", event => {
+        event.preventDefault();
+        alert("Thank you! Your message has been sent.");
+        event.currentTarget.reset();
+      });
+
+      const shopProducts = [...document.querySelectorAll("#shop > .product-grid > .product-card")];
+      const categoryCards = [...document.querySelectorAll(".category-card[data-category]")];
+      const filterButtons = [...document.querySelectorAll(".shop-filter[data-filter]")];
+      const filterStatus = document.querySelector(".filter-status");
+
+      function filterProducts(category, scrollToShop = false) {
+        let visibleCount = 0;
+
+        shopProducts.forEach(product => {
+          const visible = category === "all" || product.dataset.category === category;
+          product.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+
+        filterButtons.forEach(button => {
+          const active = button.dataset.filter === category;
+          button.classList.toggle("active", active);
+          button.setAttribute("aria-pressed", String(active));
+        });
+
+        categoryCards.forEach(card => card.classList.toggle("active", card.dataset.category === category));
+        filterStatus.textContent = category === "all"
+          ? `Showing all ${visibleCount} toys.`
+          : `Showing ${visibleCount} toys in ${categoryCards.find(card => card.dataset.category === category)?.querySelector("h3").textContent || "this category"}.`;
+
+        if (scrollToShop) {
+          document.getElementById("shop").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      }
+
+      filterButtons.forEach(button => {
+        button.addEventListener("click", () => filterProducts(button.dataset.filter));
+      });
+
+      function activateCategory(card) {
+        filterProducts(card.dataset.category, true);
+      }
+
+      categoryCards.forEach(card => {
+        card.addEventListener("click", () => activateCategory(card));
+        card.addEventListener("keydown", event => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            activateCategory(card);
+          }
+        });
+      });
+
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+          document.querySelectorAll(".modal:not([hidden])").forEach(closeModal);
+        }
+      });
+
+      const mainContent = document.querySelector("main");
+      const informationPage = document.getElementById("informationPage");
+      const informationPageContent = document.getElementById("informationPageContent");
+      const informationPageTitle = document.getElementById("informationPageTitle");
+      let activeInformationPage = null;
+      const informationPageAnchors = new Map();
+
+      [...document.querySelectorAll("[data-info-page]")].forEach(link => {
+        const pageId = link.dataset.infoPage;
+        const page = document.getElementById(pageId);
+        if (page) informationPageAnchors.set(pageId, { page, parent: page.parentNode, next: page.nextSibling });
+      });
+
+      function showInformationPage(pageId) {
+        const entry = informationPageAnchors.get(pageId);
+        if (!entry) return;
+
+        if (activeInformationPage && activeInformationPage !== entry.page) {
+          activeInformationPage.page.remove();
+          const previous = informationPageAnchors.get(activeInformationPage.id);
+          if (previous?.next?.parentNode === previous.parent) {
+            previous.parent.insertBefore(previous.page, previous.next);
+          } else {
+            previous?.parent.append(previous.page);
+          }
+        }
+
+        mainContent.hidden = true;
+        informationPage.hidden = false;
+        informationPageContent.append(entry.page);
+        activeInformationPage = { id: pageId, page: entry.page };
+        informationPageTitle.textContent = entry.page.querySelector("h2")?.textContent || "";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function showStorePage() {
+        if (activeInformationPage) {
+          const entry = informationPageAnchors.get(activeInformationPage.id);
+          activeInformationPage.page.remove();
+          if (entry?.next?.parentNode === entry.parent) {
+            entry.parent.insertBefore(activeInformationPage.page, entry.next);
+          } else {
+            entry?.parent.append(activeInformationPage.page);
+          }
+        }
+        activeInformationPage = null;
+        informationPage.hidden = true;
+        mainContent.hidden = false;
+        window.history.replaceState(null, "", window.location.pathname);
+      }
+
+      document.querySelectorAll("[data-info-page]").forEach(link => {
+        link.addEventListener("click", event => {
+          event.preventDefault();
+          showInformationPage(link.dataset.infoPage);
+          window.history.replaceState(null, "", `#${link.dataset.infoPage}`);
+        });
+      });
+
+      document.getElementById("backToStore").addEventListener("click", showStorePage);
+      document.querySelectorAll("[data-store-page]").forEach(link => {
+        link.addEventListener("click", event => {
+          event.preventDefault();
+          showStorePage();
+          document.getElementById("home").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      renderWishlist();
+      renderCart();
+      filterProducts("all");
+
+      const initialInformationPage = location.hash.slice(1);
+      if (informationPageAnchors.has(initialInformationPage)) {
+        showInformationPage(initialInformationPage);
+      }
+    </script>
+  </body>
+</html>
